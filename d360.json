@@ -1,26 +1,71 @@
 {
   "serializerVersion": 1,
+  "languages": [
+    { "code": "en", "default": true }
+  ],
   "nodes": [
     {
       "paths": [
-        { "langs": ["en"], "path": "getting-started-guides/README.md" }
+        { "langs": ["en"], "path": "user-guides/README.md" }
       ],
       "children": [
         {
           "paths": [
-            { "langs": ["en"], "path": "getting-started-guides/getting-started-guides-1.md" }
+            { "langs": ["en"], "path": "user-guides/shape-of-a-task-guide.md" }
+          ]
+        },
+        {
+          "paths": [
+            { "langs": ["en"], "path": "user-guides/screenshots-and-diagrams.md" }
+          ]
+        },
+        {
+          "paths": [
+            { "langs": ["en"], "path": "user-guides/commands-and-code.md" }
           ]
         }
       ]
     },
     {
       "paths": [
-        { "langs": ["en"], "path": "how-to-guides/README.md" }
+        { "langs": ["en"], "path": "design-and-requirements/README.md" }
       ],
       "children": [
         {
           "paths": [
-            { "langs": ["en"], "path": "how-to-guides/how-to-guides-1.md" }
+            { "langs": ["en"], "path": "design-and-requirements/design-documents.md" }
+          ]
+        },
+        {
+          "paths": [
+            { "langs": ["en"], "path": "design-and-requirements/requirements-documents.md" }
+          ]
+        },
+        {
+          "paths": [
+            { "langs": ["en"], "path": "design-and-requirements/recording-decisions.md" }
+          ]
+        }
+      ]
+    },
+    {
+      "paths": [
+        { "langs": ["en"], "path": "release-notes/README.md" }
+      ],
+      "children": [
+        {
+          "paths": [
+            { "langs": ["en"], "path": "release-notes/writing-release-notes.md" }
+          ]
+        },
+        {
+          "paths": [
+            { "langs": ["en"], "path": "release-notes/docs-for-each-version.md" }
+          ]
+        },
+        {
+          "paths": [
+            { "langs": ["en"], "path": "release-notes/shipping-docs-with-releases.md" }
           ]
         }
       ]
