@@ -13,7 +13,6 @@ seo:
 display:
   toc: true
   outline: true
----
 
 [d360]: # 'table fit-width="true" col-widths="3,2" header="none" cell-valign="r1c1=middle;r1c2=middle" border="none"'
 
