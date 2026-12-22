@@ -9,4 +9,4 @@ feedback:
   comments: true
 ---
 
-Keep your card details current so your subscription renews without a break.
+Keep your card details current so your subscription renews on time. Only billing admins can change them.
