@@ -52,6 +52,16 @@
               "path": "billing/update-your-payment-method.md"
             }
           ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "billing/set-up-tax-details.md"
+            }
+          ]
         }
       ]
     },
