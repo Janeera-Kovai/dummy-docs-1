@@ -34,7 +34,7 @@ display:
 > [!IMPORTANT]
 > **The result is the part most guides leave out**
 >
-> Without it, a reader who finishes the last step cannot tell success from a silent failure. One sentence describing what they should now see turns a guide into something they can check.
+> Without it, a reader who finishes the last step cannot tell success from a silent failure. One sentence describing what they should now see turns a guide into something they can check. Add a screenshot when the result is hard to describe.
 
 ## A template to start from
 
@@ -89,5 +89,4 @@ Where a step has sub-steps, a multi-level list keeps the lettering readers expec
 2. Export it.
 
 [d360]: # "/multi-level-list"
-
 [d360]: # 'snippet name="deleteMe"'

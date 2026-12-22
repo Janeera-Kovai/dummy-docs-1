@@ -69,6 +69,18 @@
           ]
         }
       ]
+    },
+    {
+      "paths": [
+        { "langs": ["en"], "path": "billing/README.md" }
+      ],
+      "children": [
+        {
+          "paths": [
+            { "langs": ["en"], "path": "billing/update-your-payment-method.md" }
+          ]
+        }
+      ]
     }
   ]
 }
