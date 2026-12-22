@@ -1,83 +1,192 @@
 {
   "serializerVersion": 1,
   "languages": [
-    { "code": "en", "default": true }
+    {
+      "code": "en",
+      "default": true
+    },
+    {
+      "code": "fr",
+      "hidden": true
+    }
   ],
   "nodes": [
     {
       "paths": [
-        { "langs": ["en"], "path": "user-guides/README.md" }
+        {
+          "langs": [
+            "en"
+          ],
+          "path": "billing/README.md"
+        },
+        {
+          "langs": [
+            "fr"
+          ],
+          "path": "billing/README.md"
+        }
       ],
       "children": [
         {
           "paths": [
-            { "langs": ["en"], "path": "user-guides/shape-of-a-task-guide.md" }
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "billing/download-an-invoice.md"
+            },
+            {
+              "langs": [
+                "fr"
+              ],
+              "path": "billing/telecharger-une-facture.md"
+            }
           ]
         },
         {
           "paths": [
-            { "langs": ["en"], "path": "user-guides/screenshots-and-diagrams.md" }
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "billing/update-your-payment-method.md"
+            }
           ]
         },
         {
           "paths": [
-            { "langs": ["en"], "path": "user-guides/commands-and-code.md" }
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "billing/set-up-tax-details.md"
+            }
           ]
         }
       ]
     },
     {
       "paths": [
-        { "langs": ["en"], "path": "design-and-requirements/README.md" }
+        {
+          "langs": [
+            "en"
+          ],
+          "path": "user-guides/README.md"
+        }
       ],
       "children": [
         {
           "paths": [
-            { "langs": ["en"], "path": "design-and-requirements/design-documents.md" }
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "user-guides/shape-of-a-task-guide.md"
+            }
           ]
         },
         {
           "paths": [
-            { "langs": ["en"], "path": "design-and-requirements/requirements-documents.md" }
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "user-guides/screenshots-and-diagrams.md"
+            }
           ]
         },
         {
           "paths": [
-            { "langs": ["en"], "path": "design-and-requirements/recording-decisions.md" }
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "user-guides/commands-and-code.md"
+            }
           ]
         }
       ]
     },
     {
       "paths": [
-        { "langs": ["en"], "path": "release-notes/README.md" }
+        {
+          "langs": [
+            "en"
+          ],
+          "path": "design-and-requirements/README.md"
+        }
       ],
       "children": [
         {
           "paths": [
-            { "langs": ["en"], "path": "release-notes/writing-release-notes.md" }
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "design-and-requirements/design-documents.md"
+            }
           ]
         },
         {
           "paths": [
-            { "langs": ["en"], "path": "release-notes/docs-for-each-version.md" }
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "design-and-requirements/requirements-documents.md"
+            }
           ]
         },
         {
           "paths": [
-            { "langs": ["en"], "path": "release-notes/shipping-docs-with-releases.md" }
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "design-and-requirements/recording-decisions.md"
+            }
           ]
         }
       ]
     },
     {
       "paths": [
-        { "langs": ["en"], "path": "billing/README.md" }
+        {
+          "langs": [
+            "en"
+          ],
+          "path": "release-notes/README.md"
+        }
       ],
       "children": [
         {
           "paths": [
-            { "langs": ["en"], "path": "billing/update-your-payment-method.md" }
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "release-notes/writing-release-notes.md"
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "release-notes/docs-per-version.md"
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "release-notes/shipping-docs-with-releases.md"
+            }
           ]
         }
       ]

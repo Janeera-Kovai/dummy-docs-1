@@ -23,7 +23,7 @@ display:
 
 [d360]: # 'table fit-width="true" header="none" cell-valign="r1c1=top;r1c2=top;r1c3=top" border="none"'
 
-| 📝 **[Writing release notes](writing-release-notes.md)**<br>What changed, said so the reader can act on it | 🗃️ **[Documentation for each version](docs-for-each-version.md)**<br>Keeping older releases documented | 📦 **[Docs that ship with the release](shipping-docs-with-releases.md)**<br>Getting the docs live with the feature |
+| 📝 **[Writing release notes](writing-release-notes.md)**<br>What changed, said so the reader can act on it | 🗃️ **[Documentation for each version](docs-per-version.md)**<br>Keeping older releases documented | 📦 **[Docs that ship with the release](shipping-docs-with-releases.md)**<br>Getting the docs live with the feature |
 | --- | --- | --- |
 
 [d360]: # "/table"

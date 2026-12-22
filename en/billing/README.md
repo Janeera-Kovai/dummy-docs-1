@@ -1,10 +1,8 @@
 ---
 title: Billing
-seo:
-  title: Billing
-display:
-  toc: true
-  outline: true
-feedback:
-  comments: true
 ---
+
+Find out how to pay, update your card and download invoices.
+
+- [Download an invoice](download-an-invoice.md)
+- [Update your payment method](update-your-payment-method.md)
